@@ -64,7 +64,6 @@ nav.lt #menuB{background:rgba(11,34,41,.08);color:var(--ink)}
 .hfoot{position:absolute;z-index:2;left:0;right:0;bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 .hfoot .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:12px;color:rgba(230,241,243,.6)}
 .hfoot .mono{font-size:12px}
-@media(max-width:600px){.hfoot .wrap span:last-child{display:none}}
 
 /* STATEMENT */
 .stmt{padding-block:clamp(90px,16vw,200px)}
@@ -254,7 +253,6 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
   </div>
   <div class="hfoot"><div class="wrap">
     <span class="mono">12° 03′ S · 77° 02′ W · 154 m.s.n.m.</span>
-    <span>Agujero negro de Schwarzschild · luz curvada por la gravedad, calculada en tu pantalla</span>
   </div></div>
 </header>
 
@@ -264,7 +262,6 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
 
 <section id="presentacion" class="dark" data-tone="dark">
   <canvas id="psr" aria-hidden="true"></canvas>
-  <div class="psrcap">Púlsar de Vela · periodo de 89 ms<br>animación ralentizada 40 veces</div>
   <div class="wrap pres">
     <div class="rv">
       <span class="lbl">Presentación</span>
@@ -399,7 +396,7 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
       </div>
       <div class="st rv">
         <div class="vis"><canvas id="stc" aria-label="Malla del espacio-tiempo deformada por un agujero negro y una estrella en órbita"></canvas></div>
-        <p>Visualización propia: la malla del espacio-tiempo se hunde alrededor de un agujero negro y de una estrella que lo orbita. Mueve el cursor para inclinarla.</p>
+        <p>La malla del espacio-tiempo se hunde alrededor de un agujero negro y de una estrella que lo orbita.</p>
       </div>
     </div>
   </div>
