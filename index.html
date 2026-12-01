@@ -114,6 +114,43 @@ nav.lt #menuB{background:rgba(11,34,41,.08);color:var(--ink)}
 .bar.pub i{background:linear-gradient(90deg,#0F5563,var(--or))}
 @media(max-width:760px){.prow{grid-template-columns:1fr;gap:12px}.phead{display:none}}
 
+/* TRAYECTORIA */
+.trj{padding-block:clamp(90px,11vw,150px)}
+.trj .g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.trj h2{font-size:clamp(2.1rem,4.2vw,3.4rem);color:var(--tl);margin:.6rem 0 1rem}
+.trj .g>div>p{color:var(--mut);max-width:44ch}
+.org{margin-top:32px;background:var(--hz);color:var(--hzt);border-radius:20px;padding:26px 28px;position:relative;overflow:hidden}
+.org::after{content:"";position:absolute;right:-46px;top:-46px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#000 0 36%,#ffb27a 38%,#ff7448 42%,rgba(255,116,72,.22) 56%,transparent 70%)}
+.org small{font-size:13px;font-weight:500;color:var(--or)}
+.org h3{font-family:var(--f);font-weight:300;font-size:2.2rem;letter-spacing:-.02em;margin:.2rem 0 .6rem}
+.org p{color:var(--hzm);font-size:15px;max-width:40ch;position:relative;z-index:1}
+.ev{list-style:none;border-top:1px solid var(--line)}
+.ev li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ev time{font-size:14px;color:var(--mut);white-space:nowrap}
+.ev b{display:block;font-weight:500;font-size:16px;line-height:1.35}
+.ev span{display:block;font-size:14px;color:var(--mut);margin-top:3px}
+.ev .v{display:inline-block;font-style:normal;font-size:12px;padding:.05em .6em;border-radius:99px;background:rgba(15,85,99,.08);color:var(--tl);margin-left:8px}
+@media(max-width:760px){.trj .g{grid-template-columns:1fr;gap:36px}.ev li{grid-template-columns:1fr;gap:2px}}
+
+/* CIELO */
+.sky{padding-block:clamp(90px,11vw,150px)}
+.sky .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.sky h2{font-size:clamp(2.1rem,4.2vw,3.4rem);margin:.6rem 0 .8rem}
+.skyp{color:var(--hzm);font-size:15px}
+.sl{list-style:none;margin:1.4rem 0;border-top:1px solid rgba(255,255,255,.12)}
+.sl li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:14px;align-items:center;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+.sl i{width:11px;height:11px;border-radius:50%;justify-self:center}
+.sl svg{display:block}
+.sl b{font-weight:500}
+.sl small{color:var(--hzm);font-size:14px;margin-left:6px}
+.sl em{font-style:normal;font-size:13px;color:var(--hzm);white-space:nowrap;text-align:right}
+.sl em.ok{color:var(--cy)}
+.skyn{font-size:13px;color:var(--hzm);max-width:50ch}
+.chart{position:relative;aspect-ratio:1;width:100%;max-width:560px;justify-self:center}
+#skySvg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#skySvg text{paint-order:stroke;stroke:#061A20;stroke-width:4px;stroke-linejoin:round}
+@media(max-width:760px){.sky .g{grid-template-columns:1fr;gap:28px}}
+
 /* METODOLOGÍAS (pinned scrub) */
 #metodologias{position:relative;height:330vh;background:var(--w)}
 .pin{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px}
@@ -235,6 +272,7 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
     <ul class="pills" id="pills">
       <li><a href="#presentacion">Presentación</a></li>
       <li><a href="#investigacion">Investigación</a></li>
+      <li><a href="#trayectoria">Trayectoria</a></li>
       <li><a href="#metodologias">Metodologías</a></li>
       <li><a href="#tic">TIC</a></li>
       <li><a href="#recursos">Recursos</a></li>
@@ -271,8 +309,10 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
     </div>
     <ul class="roles rv">
       <li>SPACE-UNMSM <span>Miembro · primer grupo de astronomía profesional del Perú</span></li>
-      <li>IEEE NPSS UNMSM <span>Vicepresidente</span></li>
+      <li>IEEE NPSS UNMSM <span>Vicepresidente y Director de Proyectos e Investigación</span></li>
+      <li>ASTRUN 2026 <span>Comité organizador</span></li>
       <li>Olimpiadas Peruanas de Astronomía y Astronáutica <span>Comité Olímpico Nacional</span></li>
+      <li>Tutorías UNMSM <span>Tutor de estudiantes de pregrado</span></li>
       <li>Museo de Historia Natural UNMSM <span>Colaborador</span></li>
       <li>Viernes Astronómicos <span>Organizador</span></li>
     </ul>
@@ -290,9 +330,9 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
     </div>
     <div class="stats rv">
       <div><b data-n="2530">2 530</b><span>núcleos activos de galaxias analizados</span></div>
-      <div><b data-n="5">5</b><span>proyectos de investigación</span></div>
+      <div><b data-n="7">7</b><span>proyectos de investigación</span></div>
+      <div><b data-n="9">9</b><span>escuelas y encuentros internacionales</span></div>
       <div><b data-n="3">3</b><span>trabajos de clase en este portafolio</span></div>
-      <div><b data-n="3">3</b><span>metodologías activas aplicadas</span></div>
     </div>
   </div>
 </section>
@@ -304,12 +344,49 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
     <p class="intro rv">Cada proyecto avanza por las mismas etapas que pido a mis estudiantes recorrer: datos, análisis, escritura y comunicación.</p>
     <div class="ptab">
       <div class="prow phead"><span>Proyecto</span><div class="stages"><span>Datos</span><span>Análisis</span><span>Manuscrito</span><span>Presentado</span><span>Publicado</span></div></div>
-      <div class="prow rv"><div><h3>Acoplamiento disco-corona en AGN</h3><p>Relación UV-óptico y rayos X en 2 530 AGN tipo 1 · SDSS DR16 × Chandra CSC 2.1 · DIA Perú, Cajamarca 2026</p></div><div class="bar" style="--v:80%"><i></i><em>En curso</em></div></div>
-      <div class="prow rv"><div><h3>Calendario Astronómico 2026</h3><p>SPACE-UNMSM · registrado ante la IAU, cobertura de Agencia Andina</p><div class="links"><a href="https://revistasinvestigacion.unmsm.edu.pe/index.php/fisica/article/view/31971" target="_blank" rel="noopener">Ver publicación ↗</a><a href="https://iauoutreach.org/astronomy-outreach/map" target="_blank" rel="noopener">Registro IAU ↗</a></div></div><div class="bar pub" style="--v:100%"><i></i><em style="color:#fff">Publicado</em></div></div>
+      <div class="prow rv"><div><h3>Ondas gravitacionales en gravedad modificada</h3><p>Tesis de licenciatura · ondas gravitacionales más allá de la Relatividad General</p></div><div class="bar" style="--v:40%"><i></i><em>En desarrollo</em></div></div>
+      <div class="prow rv"><div><h3>Acoplamiento disco–toro–corona en AGN</h3><p>Primera versión con 2 530 AGN tipo 1 (SDSS DR16 × Chandra CSC 2.1), presentada en DIA Perú 2026. Ahora la rehago con estadística bayesiana, SDSS DR16Q, eROSITA y XMM-Newton.</p></div><div class="bar" style="--v:40%"><i></i><em>Nueva versión</em></div></div>
+      <div class="prow rv"><div><h3>Cúmulos abiertos binarios con Gaia DR3</h3><p>¿Están ligados por la gravedad o comparten origen? Con SPACE-UNMSM, póster para ASTRUN 2026</p></div><div class="bar" style="--v:30%"><i></i><em>En curso</em></div></div>
+      <div class="prow rv"><div><h3>Calendario Astronómico 2026 y 2027</h3><p>SPACE-UNMSM · edición 2026 registrada ante la IAU y con cobertura de Agencia Andina; edición 2027 lista</p><div class="links"><a href="https://revistasinvestigacion.unmsm.edu.pe/index.php/fisica/article/view/31971" target="_blank" rel="noopener">Ver publicación ↗</a><a href="https://iauoutreach.org/astronomy-outreach/map" target="_blank" rel="noopener">Registro IAU ↗</a></div></div><div class="bar pub" style="--v:100%"><i></i><em style="color:#fff">Publicado</em></div></div>
       <div class="prow rv"><div><h3>Vuelo aviar en exoplanetas</h3><p>Condiciones físicas que permitirían volar a un ave en un exoplaneta habitable</p></div><div class="bar" style="--v:60%"><i></i><em>En preparación</em></div></div>
       <div class="prow rv"><div><h3>Arqueoastronomía andina</h3><p>Prácticas astronómicas de la civilización andina y su relación con el cielo</p></div><div class="bar" style="--v:60%"><i></i><em>En preparación</em></div></div>
-      <div class="prow rv"><div><h3>Detección de asteroides IASC</h3><p>Búsqueda en imágenes de Pan-STARRS</p></div><div class="bar" style="--v:80%"><i></i><em>Presentado</em></div></div>
+      <div class="prow rv"><div><h3>Detección de asteroides IASC</h3><p>Búsqueda en imágenes de Pan-STARRS · póster en el Día Internacional del Asteroide 2026</p></div><div class="bar" style="--v:80%"><i></i><em>Presentado</em></div></div>
     </div>
+  </div>
+</section>
+
+<section id="trayectoria" class="trj" data-tone="light">
+  <div class="wrap g">
+    <div class="rv">
+      <span class="lbl">Trayectoria</span>
+      <h2 class="disp">Escuelas y encuentros internacionales</h2>
+      <p>Cada escuela me deja preguntas nuevas para la investigación y ejemplos nuevos para el aula.</p>
+      <div class="org"><small>Organización</small><h3>ASTRUN 2026</h3><p>Parte del comité organizador. Contribuciones con SPACE-UNMSM: póster sobre cúmulos abiertos binarios con Gaia DR3 y charla del Calendario Astronómico 2027.</p></div>
+    </div>
+    <ol class="ev rv">
+      <li><time>nov–dic 2026</time><div><b>Theory and Applications of Machine Learning</b><span>ICTP Physics Without Frontiers · UNAH, Honduras<em class="v">virtual</em></span></div></li>
+      <li><time>oct 2026</time><div><b>1st Arica School of Cosmology and Gravitation</b><span>y 3rd International Joint Meeting on Cosmology and Gravitation · Arica, Chile · con póster</span></div></li>
+      <li><time>10–14 ago 2026</time><div><b>CosmoBase+26</b><span>Escuela de verano · BUAP, Puebla, México</span></div></li>
+      <li><time>20–24 jul 2026</time><div><b>Sagan Summer Workshop: Exoplanets with Roman Surveys</b><span>NExScI · Caltech<em class="v">virtual</em></span></div></li>
+      <li><time>13–31 jul 2026</time><div><b>III São Paulo School on Gravitational Physics</b><span>GraSP · ICTP Physics Without Frontiers<em class="v">virtual</em></span></div></li>
+      <li><time>6–11 jul 2026</time><div><b>7th International School on Gravity, Cosmology and Astrophysics</b><span>Universidad Técnica Estatal Bauman y Sociedad Gravitacional Rusa · Moscú, Rusia</span></div></li>
+      <li><time>jul 2026</time><div><b>Santiago School of Physics 2026</b><span>Santiago, Chile · con beca</span></div></li>
+      <li><time>2025–2026</time><div><b>GWOSC Open Data Workshops</b><span>Datos abiertos de LIGO, Virgo y KAGRA<em class="v">virtual</em></span></div></li>
+      <li><time>2025</time><div><b>XI Escuela Ecuatoriana de Astronomía y Astrofísica</b><span>Ecuador<em class="v">virtual</em></span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="cielo" class="sky dark" data-tone="dark">
+  <div class="wrap g">
+    <div class="rv">
+      <span class="lbl">Datos en vivo</span>
+      <h2 class="disp">Esta noche sobre Lima</h2>
+      <p class="skyp" id="skyWhen">Calculando el cielo de hoy…</p>
+      <ul class="sl" id="skyList"></ul>
+      <p class="skyn">Posiciones calculadas en tu navegador con los elementos orbitales del JPL de la NASA, el mismo tipo de cálculo que usamos en el Calendario Astronómico de SPACE-UNMSM.</p>
+    </div>
+    <div class="chart rv"><svg id="skySvg" role="img" aria-label="Carta del cielo de Lima con la Luna, los planetas y las estrellas más brillantes"></svg></div>
   </div>
 </section>
 
@@ -428,7 +505,7 @@ footer{padding-block:64px calc(32px + env(safe-area-inset-bottom,0px))}
   <div class="wrap">
     <div class="fg">
       <div><a class="logo" href="#hero"><i><b></b><b></b></i>Jiro Fabián</a><p>Estudiante de Física en la UNMSM. Astrofísica de objetos compactos, divulgación y docencia.</p></div>
-      <div><h4>Portafolio</h4><ul><li><a href="#presentacion">Presentación</a></li><li><a href="#metodologias">Metodologías</a></li><li><a href="#tic">TIC</a></li><li><a href="#recursos">Recursos</a></li></ul></div>
+      <div><h4>Portafolio</h4><ul><li><a href="#presentacion">Presentación</a></li><li><a href="#trayectoria">Trayectoria</a></li><li><a href="#cielo">El cielo hoy</a></li><li><a href="#metodologias">Metodologías</a></li><li><a href="#tic">TIC</a></li><li><a href="#recursos">Recursos</a></li></ul></div>
       <div><h4>Grupos</h4><ul><li>SPACE-UNMSM</li><li>IEEE NPSS UNMSM</li><li>OPEAA</li></ul></div>
       <div><h4>Curso</h4><ul><li>Metodología de la Enseñanza en Física</li><li>Dra. Silvia Marisel Espinoza Suárez</li></ul></div>
     </div>
@@ -633,6 +710,66 @@ function f(now){if(!on)return;const[w,h,d]=fit(c);x.clearRect(0,0,w,h);const t=R
   const bh=P(0,z(0,0)+.3,0);x.fillStyle='#04141A';x.beginPath();x.arc(bh[0],bh[1],sc*.42,0,7);x.fill();x.strokeStyle='#FF7448';x.lineWidth=2*d;x.beginPath();x.arc(bh[0],bh[1],sc*.52,0,7);x.stroke();
   const s2=P(ox,z(ox,oz)+.35,oz);const g=x.createRadialGradient(s2[0],s2[1],0,s2[0],s2[1],sc*.9);g.addColorStop(0,'rgba(143,227,238,.9)');g.addColorStop(1,'rgba(143,227,238,0)');x.fillStyle=g;x.beginPath();x.arc(s2[0],s2[1],sc*.9,0,7);x.fill();x.fillStyle='#0F5563';x.beginPath();x.arc(s2[0],s2[1],sc*.22,0,7);x.fill();
   if(!RM)requestAnimationFrame(f)}
+}
+
+/* ===== Live sky over Lima ===== */
+{
+const rad=Math.PI/180,LAT=-12.046,LON=-77.043,EPS=23.43928*rad;
+const EL={Mercurio:[.38709927,.00000037,.20563593,.00001906,7.00497902,-.00594749,252.2503235,149472.67411175,77.45779628,.16047689,48.33076593,-.12534081],
+Venus:[.72333566,.0000039,.00677672,-.00004107,3.39467605,-.0007889,181.9790995,58517.81538729,131.60246718,.00268329,76.67984255,-.27769418],
+Tierra:[1.00000261,.00000562,.01671123,-.00004392,-.00001531,-.01294668,100.46457166,35999.37244981,102.93768193,.32327364,0,0],
+Marte:[1.52371034,.00001847,.0933941,.00007882,1.84969142,-.00813131,-4.55343205,19140.30268499,-23.94362959,.44441088,49.55953891,-.29257343],
+'Júpiter':[5.202887,-.00011607,.04838624,-.00013253,1.30439695,-.00183714,34.39644051,3034.74612775,14.72847983,.21252668,100.47390909,.20469106],
+Saturno:[9.53667594,-.0012506,.05386179,-.00050991,2.48599187,.00193609,49.95424423,1222.49362201,92.59887831,-.41897216,113.66242448,-.28867794]};
+const PL=[['Mercurio','#cfc6ba'],['Venus','#fff1c9'],['Marte','#ff8a5c'],['Júpiter','#f3d6a8'],['Saturno','#e9d29a']];
+const ST=[['Sirio',101.287,-16.716,-1.46],['Canopo',95.988,-52.696,-.74],['α Centauri',219.902,-60.834,-.27],['Arturo',213.915,19.182,-.05],['Vega',279.234,38.784,.03],['Capella',79.172,45.998,.08],['Rigel',78.634,-8.202,.13],['Proción',114.825,5.225,.34],['Achernar',24.429,-57.237,.46],['Betelgeuse',88.793,7.407,.5],['',210.956,-60.373,.61],['',297.696,8.868,.76],['Cruz del Sur',186.65,-63.099,.77],['',68.98,16.509,.86],['',247.352,-26.432,.96],['',201.298,-11.161,.97],['',116.329,28.026,1.14],['',344.413,-29.622,1.16],['',310.358,45.28,1.25],['',191.93,-59.689,1.25],['',187.791,-57.113,1.63]];
+function kep(M,e){let E=M;for(let i=0;i<10;i++)E-=(E-e*Math.sin(E)-M)/(1-e*Math.cos(E));return E}
+function helio(k,T){const q=EL[k],a=q[0]+q[1]*T,e=q[2]+q[3]*T,I=(q[4]+q[5]*T)*rad,L=q[6]+q[7]*T,wb=q[8]+q[9]*T,Om=(q[10]+q[11]*T)*rad;
+ const w=wb*rad-Om,M=((((L-wb)%360)+540)%360-180)*rad,E=kep(M,e);
+ const xp=a*(Math.cos(E)-e),yp=a*Math.sqrt(1-e*e)*Math.sin(E),cw=Math.cos(w),sw=Math.sin(w),cO=Math.cos(Om),sO=Math.sin(Om),cI=Math.cos(I),sI=Math.sin(I);
+ return[(cw*cO-sw*sO*cI)*xp+(-sw*cO-cw*sO*cI)*yp,(cw*sO+sw*cO*cI)*xp+(-sw*sO+cw*cO*cI)*yp,sw*sI*xp+cw*sI*yp]}
+function eqc(x,y,z){const ye=y*Math.cos(EPS)-z*Math.sin(EPS),ze=y*Math.sin(EPS)+z*Math.cos(EPS);return[Math.atan2(ye,x),Math.atan2(ze,Math.hypot(x,ye))]}
+function hz(ra,de,jd){const H=((280.46061837+360.98564736629*(jd-2451545))+LON)*rad-ra,f=LAT*rad;
+ const alt=Math.asin(Math.sin(f)*Math.sin(de)+Math.cos(f)*Math.cos(de)*Math.cos(H));
+ const az=Math.atan2(-Math.cos(de)*Math.sin(H),Math.sin(de)*Math.cos(f)-Math.cos(de)*Math.cos(H)*Math.sin(f));
+ return[alt/rad,(az/rad+360)%360]}
+function sunAlt(ms){const jd=ms/864e5+2440587.5,T=(jd-2451545)/36525,E=helio('Tierra',T),s=eqc(-E[0],-E[1],-E[2]);return hz(s[0],s[1],jd)[0]}
+function compute(ms){const jd=ms/864e5+2440587.5,T=(jd-2451545)/36525,E=helio('Tierra',T);
+ const pl=PL.map(([n,c])=>{const P=helio(n,T),g=eqc(P[0]-E[0],P[1]-E[1],P[2]-E[2]),h=hz(g[0],g[1],jd);return{n,c,alt:h[0],az:h[1]}});
+ const d=jd-2451545,Mm=(134.963+13.064993*d)*rad,F=(93.272+13.22935*d)*rad,lam=(218.316+13.176396*d+6.289*Math.sin(Mm))*rad,bet=5.128*Math.sin(F)*rad;
+ const mq=eqc(Math.cos(bet)*Math.cos(lam),Math.cos(bet)*Math.sin(lam),Math.sin(bet)),mh=hz(mq[0],mq[1],jd);
+ const el=lam-Math.atan2(-E[1],-E[0]),k=(1-Math.cos(bet)*Math.cos(el))/2,wax=Math.sin(el)>0;
+ const st=ST.map(([n,ra,de,m])=>{const h=hz(ra*rad,de*rad,jd);return{n,m,alt:h[0],az:h[1]}});
+ return{pl,moon:{alt:mh[0],az:mh[1],k,wax},st}}
+const DIR=['N','NE','E','SE','S','SO','O','NO'];const dir=a=>DIR[Math.round(a/45)%8];
+function phaseName(k,w){if(k<.03)return'Luna nueva';if(k>.97)return'Luna llena';if(k>.45&&k<.55)return w?'Cuarto creciente':'Cuarto menguante';return k<.5?(w?'Creciente':'Menguante'):(w?'Gibosa creciente':'Gibosa menguante')}
+function moonPath(cx,cy,r,k,w){const s=w?-1:1,tx=Math.abs(r*(1-2*k)),o=s>0?1:0,t=k<.5?(s>0?0:1):(s>0?1:0);
+ return`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#203a42"/><path d="M${cx} ${cy-r}A${r} ${r} 0 0 ${o} ${cx} ${cy+r}A${tx} ${r} 0 0 ${t} ${cx} ${cy-r}Z" fill="#f2efe4"/>`}
+const svg=D.getElementById('skySvg'),list=D.getElementById('skyList'),when=D.getElementById('skyWhen');
+let S=null;
+function target(){const now=Date.now(),l=new Date(now-5*36e5),h=l.getUTCHours();if(h>=19||h<5)return[now,true];return[Date.UTC(l.getUTCFullYear(),l.getUTCMonth(),l.getUTCDate(),26,0),false]}
+function update(){const[t,live]=target();S=compute(t);
+ const l=new Date(t-5*36e5),base=Date.UTC(l.getUTCFullYear(),l.getUTCMonth(),l.getUTCDate(),21,0);let set=null;
+ for(let m=base;m<base+5*36e5;m+=6e4){if(sunAlt(m)<-.833){set=m;break}}
+ const fd=new Intl.DateTimeFormat('es-PE',{weekday:'long',day:'numeric',month:'long',timeZone:'America/Lima'}).format(t);
+ const ft=x=>new Intl.DateTimeFormat('es-PE',{hour:'numeric',minute:'2-digit',timeZone:'America/Lima'}).format(x);
+ when.textContent=`${fd.charAt(0).toUpperCase()+fd.slice(1)} · ${live?'cielo de este momento ('+ft(t)+')':'a las '+ft(t)}${set?' · puesta de sol '+ft(set):''}`;
+ const row=(ico,name,extra,alt,az)=>{const vis=alt>8,lo=alt>0&&alt<=8;return`<li>${ico}<span><b>${name}</b>${extra?`<small>${extra}</small>`:''}</span><em class="${vis?'ok':''}">${alt>0?`${Math.round(alt)}° sobre el horizonte ${dir(az)}`:'bajo el horizonte'}${lo?' · muy bajo':''}</em></li>`};
+ const m=S.moon,items=[row(`<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">${moonPath(9,9,7,m.k,m.wax)}</svg>`,'Luna',`${phaseName(m.k,m.wax)} · ${Math.round(m.k*100)}\u00a0%`,m.alt,m.az)];
+ [...S.pl].sort((a,b)=>b.alt-a.alt).forEach(p=>items.push(row(`<i style="background:${p.c}"></i>`,p.n,'',p.alt,p.az)));
+ list.innerHTML=items.join('');draw()}
+function draw(){if(!S)return;const W=svg.clientWidth||400,H=svg.clientHeight||400,cx=W/2,cy=H/2,R=Math.min(W,H)/2-26;
+ const P=(alt,az)=>{const r=R*(90-alt)/90;return[cx-r*Math.sin(az*rad),cy-r*Math.cos(az*rad)]};let o='';
+ o+=`<defs><radialGradient id="skg"><stop offset="0" stop-color="#0d3440"/><stop offset="1" stop-color="#071f27"/></radialGradient></defs>`;
+ o+=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#skg)" stroke="rgba(143,227,238,.45)"/>`;
+ [30,60].forEach(a=>o+=`<circle cx="${cx}" cy="${cy}" r="${R*(90-a)/90}" fill="none" stroke="rgba(143,227,238,.14)" stroke-dasharray="3 5"/>`);
+ [['N',0],['E',90],['S',180],['O',270]].forEach(([n,a])=>{const q=P(-14,a);o+=`<text x="${q[0]}" y="${q[1]+5}" text-anchor="middle" font-size="13" fill="#9DB5BB">${n}</text>`});
+ S.st.forEach(s=>{if(s.alt<0)return;const q=P(s.alt,s.az),r=Math.max(1,2.6-s.m*.9);o+=`<circle cx="${q[0]}" cy="${q[1]}" r="${r}" fill="#dff3f6"/>`;if(s.n&&W>320)o+=`<text x="${q[0]+6}" y="${q[1]-5}" font-size="12" fill="rgba(223,243,246,.7)">${s.n}</text>`});
+ S.pl.forEach(p=>{if(p.alt<0)return;const q=P(p.alt,p.az);o+=`<circle cx="${q[0]}" cy="${q[1]}" r="11" fill="${p.c}" opacity=".18"/><circle cx="${q[0]}" cy="${q[1]}" r="5" fill="${p.c}"/><text x="${q[0]+9}" y="${q[1]+16}" font-size="13" font-weight="500" fill="${p.c}">${p.n}</text>`});
+ const m=S.moon;if(m.alt>0){const q=P(m.alt,m.az);o+=moonPath(q[0],q[1],10,m.k,m.wax)+`<text x="${q[0]+14}" y="${q[1]+4}" font-size="13" fill="#f2efe4">Luna</text>`}
+ o+=`<text x="${W-2}" y="${H-4}" text-anchor="end" font-size="12" fill="#9DB5BB">Centro: cenit · borde: horizonte</text>`;
+ svg.innerHTML=o}
+try{update();new ResizeObserver(draw).observe(svg);setInterval(update,3e5)}catch(err){console.warn(err);when.textContent='No se pudo calcular el cielo en este navegador.'}
 }
 
 /* ===== PDF modal ===== */
